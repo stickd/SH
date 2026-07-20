@@ -19,7 +19,9 @@ export function contactEmailTemplate(data: ContactInput) {
   const rows = [
     ["Leistung", data.service],
     ["Objekt", data.property],
+    ["Vorhaben", data.projectType],
     ["Projektstatus", data.projectStatus],
+    ["Zeitraum", data.timeframe],
     ["Beschreibung", data.description],
     ["Name", `${data.firstName} ${data.lastName}`],
     ["E-Mail", data.email],
