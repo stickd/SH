@@ -3,7 +3,7 @@
 :root { --background:#f7f5f0; --surface:#fff; --surface-muted:#ebe8df; --foreground:#1b2420; --foreground-muted:#65706a; --primary:#35665d; --primary-hover:#254f48; --accent:#c8e64b; --border:#d9d7ce; --dark:#1d2823; --radius-sm:8px; --radius-md:14px; --radius-lg:20px; --radius-xl:28px; }
 * { border-color:var(--border); }
 html { scroll-behavior:smooth; }
-body { background:var(--background); color:var(--foreground); font-family:var(--font-manrope),Arial,Helvetica,sans-serif; text-rendering:optimizeLegibility; }
+body { overflow-x:clip; background:var(--background); color:var(--foreground); font-family:var(--font-manrope),Arial,Helvetica,sans-serif; text-rendering:optimizeLegibility; }
 section { scroll-margin-top:6rem; }
 ::selection { background:#d8e8c6; color:var(--dark); }
 :focus-visible { outline:3px solid #85a997; outline-offset:3px; }
