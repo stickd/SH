@@ -13,7 +13,7 @@ export async function sendContactRequest(data: ContactInput) {
     from,
     to,
     replyTo: data.email,
-    subject: "Neue Projektanfrage über krahe-remagen.de",
+    subject: "Neue Projektanfrage über haustechnik-rhein-ahr.de",
     html,
     text,
   });

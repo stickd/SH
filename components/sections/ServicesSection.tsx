@@ -1,4 +1,4 @@
-import { Droplets } from "lucide-react";
+import { Building2 } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ServiceCard } from "@/components/ui/ServiceCard";
@@ -17,12 +17,12 @@ export function ServicesSection() {
           {services.map((service) => (
             <ServiceCard key={service.slug} service={service} />
           ))}
-          <div className="rounded-[var(--radius-lg)] border border-dashed bg-[var(--surface-muted)] p-7">
-            <Droplets className="text-[var(--primary)]" size={28} />
-            <h3 className="mt-8 text-xl font-semibold tracking-[-0.03em]">Wasserhygiene</h3>
+          <div className="rounded-[var(--radius-lg)] border bg-[var(--surface-muted)] p-7">
+            <Building2 className="text-[var(--primary)]" size={28} />
+            <h3 className="mt-8 text-xl font-semibold tracking-[-0.03em]">Gewerbliche Lösungen</h3>
             <p className="mt-3 leading-7 text-[var(--foreground-muted)]">
-              Ein Themenbereich unseres Angebots. Die detaillierte Leistungsbeschreibung wird nach
-              fachlicher Abstimmung ergänzt.
+              Bedarfsoptimierte Systeme für Ihre Gewerbeeinheit. Gerne konzipieren wir eine effiziente
+              Lösung, die Verbrauch und Kosten senkt.
             </p>
           </div>
         </div>

@@ -14,14 +14,13 @@ export default function ImpressumPage() {
         {legalNotice}
       </p>
       <div className="mt-10 leading-8">
-        <p className="font-semibold">{company.name}</p>
+        <p className="font-semibold">{company.legalName}</p>
         <p>
-          {company.responsiblePerson}
-          <br />
           {company.street}
           <br />
           {company.postalCode} {company.city}
         </p>
+        <p className="mt-6">Vertreten durch: {company.responsiblePerson} (Geschäftsführer)</p>
         <p className="mt-6">
           Telefon:{" "}
           <a className="underline" href={company.phoneHref}>
@@ -35,7 +34,12 @@ export default function ImpressumPage() {
             {company.email}
           </a>
         </p>
-        <p className="mt-6">Umsatzsteuer-Identifikationsnummer: {company.vatId}</p>
+        <p className="mt-6">Öffnungszeiten: {company.openingHours}</p>
+        <p className="mt-6">
+          Handelsregister: {company.registerInfo}
+          <br />
+          Umsatzsteuer-Identifikationsnummer: {company.vatId}
+        </p>
       </div>
     </Container>
   );

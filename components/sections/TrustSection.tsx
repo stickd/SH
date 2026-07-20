@@ -1,13 +1,12 @@
 import { Check } from "lucide-react";
 import { Container } from "@/components/ui/Container";
-import { companyClaims } from "@/content/company";
 
 export function TrustSection() {
   const items = [
-    "Persönliche Beratung",
-    "Planung und Modernisierung",
-    "Heizung, Sanitär und Klima aus einer Hand",
-    companyClaims.longevity,
+    "Meisterbetrieb für Heizung & Sanitär",
+    "Haustechnik aus einer Hand",
+    "Herstellerunabhängige Wartung",
+    "Schnelle Hilfe im Notfall",
   ];
   return (
     <section className="border-b bg-white py-7">

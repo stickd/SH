@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/content/services";
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.krahe-remagen.de";
+const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.haustechnik-rhein-ahr.de";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     "",

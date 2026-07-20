@@ -17,23 +17,23 @@ export function HeroSection() {
       <Container>
         <div className="max-w-3xl">
           <p className="text-xs font-bold tracking-[0.16em] text-[#b8d8d3] uppercase">
-            Sanitär · Heizung · Klima aus Remagen
+            Heizung · Sanitär · Klima – Meisterbetrieb aus Remagen
           </p>
           <h1 className="mt-6 text-5xl font-semibold tracking-[-0.06em] sm:text-6xl lg:text-7xl">
-            Moderne Wärme- und Badlösungen für Ihr Zuhause
+            Ihre Haustechnik aus einer Hand – professionell &amp; nachhaltig
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-8 text-[#e0e9e7]">
-            Krahe begleitet Sie von der persönlichen Beratung über die Planung bis zur fachgerechten
-            Umsetzung und Betreuung Ihrer Anlage.
+            Sie möchten Ihr Bad sanieren, eine neue und effiziente Heizung oder einen verlässlichen
+            Partner für die Zukunft? Wir finden gemeinsam mit Ihnen die passende Lösung.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <Button href="/#anfrage">Projekt anfragen</Button>
+            <Button href="/#anfrage">Beratung anfragen</Button>
             <Button href="/#leistungen" variant="secondary">
               Leistungen ansehen
             </Button>
           </div>
           <p className="mt-12 text-sm font-medium text-[#d6e6e3]">
-            Fachbetrieb aus Remagen · Persönliche Beratung · Lösungen für Modernisierung und Neubau
+            Meisterbetrieb aus Remagen · Haustechnik aus einer Hand · Herstellerunabhängige Wartung
           </p>
         </div>
       </Container>

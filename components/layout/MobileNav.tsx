@@ -36,7 +36,7 @@ export function MobileNav() {
             className="fixed inset-0 z-50 bg-[var(--dark)] p-6 text-white"
           >
             <div className="flex items-center justify-between">
-              <span className="font-bold">Krahe Sanitär & Heizung</span>
+              <span className="font-bold">Haustechnik Rhein-Ahr</span>
               <button
                 type="button"
                 className="grid size-11 place-items-center rounded-full border border-white/30"

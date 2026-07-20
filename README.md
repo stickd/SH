@@ -1,6 +1,6 @@
-# Krahe Sanitär & Heizung
+# Haustechnik Rhein-Ahr (Hesseler-Hammoudi GmbH)
 
-Premium landing page for a German SHK company, built with Next.js 16, TypeScript and Tailwind CSS.
+Premium landing page for the German SHK Meisterbetrieb Haustechnik Rhein-Ahr in Remagen, built with Next.js 16, TypeScript and Tailwind CSS. Content is personalized in `content/` (company, services, reviews, navigation).
 
 ## Start
 

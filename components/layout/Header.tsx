@@ -12,10 +12,10 @@ export function Header() {
       <Container className="flex min-h-20 items-center justify-between gap-5">
         <Link href="/" className="leading-tight">
           <span className="block text-lg font-bold tracking-[-0.04em] text-[var(--dark)]">
-            Krahe
+            Haustechnik Rhein-Ahr
           </span>
           <span className="block text-xs font-medium tracking-wide text-[var(--foreground-muted)]">
-            Sanitär & Heizung
+            Heizung · Sanitär · Klima
           </span>
         </Link>
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Hauptnavigation">

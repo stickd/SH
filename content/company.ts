@@ -1,16 +1,24 @@
 export const company = {
-  name: "Krahe Sanitär & Heizung",
-  responsiblePerson: "Alexander Krahe",
-  street: "Alexander-von-Humboldt-Str. 10",
+  name: "Haustechnik Rhein-Ahr",
+  legalName: "Hesseler-Hammoudi GmbH",
+  responsiblePerson: "Ahmad Ali Hammoudi",
+  street: "Sinziger Str. 34",
   postalCode: "53424",
   city: "Remagen",
-  phoneDisplay: "02642 1522",
-  phoneHref: "tel:+4926421522",
-  fax: "+49 2642 901116",
-  email: "info@krahe-remagen.de",
-  vatId: "DE 250 998 296",
+  phoneDisplay: "02642 42665",
+  phoneHref: "tel:+49264242665",
+  phoneSecondaryDisplay: "02642 980257",
+  phoneSecondaryHref: "tel:+492642980257",
+  fax: "02642 98 02 57",
+  email: "info@haustechnik-rhein-ahr.de",
+  openingHours: "Montag – Freitag 9:00 – 17:00 Uhr sowie nach Vereinbarung",
+  mapsUrl:
+    "https://www.google.com/maps/place/Sinziger+Str.+34,+53424+Remagen/@50.5694393,7.2372918,17z",
+  // Für den Impressum-Betrieb vor Veröffentlichung ergänzen:
+  vatId: "{USt-IdNr. ergänzen}",
+  registerInfo: "{Handelsregister / Registergericht ergänzen}",
 } as const;
 
 export const companyClaims = {
-  longevity: "Seit über 80 Jahren in Remagen",
+  promise: "Teil einer Lösung – nie Teil eines Problems.",
 } as const;
