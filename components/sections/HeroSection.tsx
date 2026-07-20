@@ -1,41 +1,59 @@
+"use client";
+
 import Image from "next/image";
+import { ArrowDown } from "lucide-react";
+import { useEffect, useRef } from "react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 
 export function HeroSection() {
+  const imageRef = useRef<HTMLImageElement>(null);
+
+  useEffect(() => {
+    const media = window.matchMedia("(min-width: 1024px) and (prefers-reduced-motion: no-preference)");
+    const move = (event: MouseEvent) => {
+      if (!media.matches || !imageRef.current) return;
+      imageRef.current.style.transform = `scale(1.02) translate(${(event.clientX / innerWidth - 0.5) * 1.2}%, ${(event.clientY / innerHeight - 0.5) * 1.2}%)`;
+    };
+    window.addEventListener("mousemove", move, { passive: true });
+    return () => window.removeEventListener("mousemove", move);
+  }, []);
+
   return (
-    <section className="relative isolate overflow-hidden bg-[var(--dark)] py-20 text-white sm:py-28 lg:py-36">
+    <section className="relative isolate flex min-h-[92svh] items-end overflow-hidden bg-[var(--dark)] pb-14 pt-32 text-white sm:min-h-[96svh] sm:pb-20">
       <Image
-        src="/images/hero/hero-placeholder.webp"
-        alt="Ersetzbares Platzhalterbild: modernes Wohnhaus mit Wärmepumpe"
+        src="/images/hero/remagen-heat-pump-hero.png"
+        alt="Modernes Wohnhaus mit integrierter Wärmepumpe"
         fill
         priority
         sizes="100vw"
-        className="-z-20 object-cover object-center opacity-45"
+        ref={imageRef}
+        className="hero-image -z-20 object-cover object-center transition-transform duration-700 ease-out"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#14201f] via-[#14201f]/85 to-[#14201f]/25" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17221d]/72 via-[#17221d]/37 to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-2/3 bg-gradient-to-t from-[#17221d]/58 to-transparent" />
       <Container>
-        <div className="max-w-3xl">
-          <p className="text-xs font-bold tracking-[0.16em] text-[#b8d8d3] uppercase">
-            Sanitär · Heizung · Klima aus Remagen
-          </p>
-          <h1 className="mt-6 text-5xl font-semibold tracking-[-0.06em] sm:text-6xl lg:text-7xl">
-            Moderne Wärme- und Badlösungen für Ihr Zuhause
+        <div className="max-w-4xl">
+          <p className="hero-copy eyebrow text-[#d8e8c6]">Sanitär · Heizung · Klima aus Remagen</p>
+          <h1 className="mt-5 text-5xl font-semibold tracking-[-0.065em] sm:text-6xl lg:text-8xl">
+            <span className="hero-line block">Moderne Wärme- und</span>
+            <span className="hero-line block">Badlösungen für Ihr Zuhause.</span>
           </h1>
-          <p className="mt-7 max-w-2xl text-lg leading-8 text-[#e0e9e7]">
-            Krahe begleitet Sie von der persönlichen Beratung über die Planung bis zur fachgerechten
-            Umsetzung und Betreuung Ihrer Anlage.
+          <p className="hero-copy mt-7 max-w-xl text-lg leading-8 text-white/88">
+            Krahe begleitet Sie von der persönlichen Beratung über die Planung bis zur fachgerechten Umsetzung und Betreuung Ihrer Anlage.
           </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <Button href="/#anfrage">Projekt anfragen</Button>
-            <Button href="/#leistungen" variant="secondary">
-              Leistungen ansehen
-            </Button>
+          <div className="hero-actions mt-9 flex flex-col gap-3 sm:flex-row">
+            <Button href="/#anfrage" className="bg-[var(--accent)] text-[var(--dark)] hover:bg-[#d8f560]">Projekt anfragen</Button>
+            <Button href="/#leistungen" variant="secondary">Leistungen ansehen</Button>
           </div>
-          <p className="mt-12 text-sm font-medium text-[#d6e6e3]">
-            Fachbetrieb aus Remagen · Persönliche Beratung · Lösungen für Modernisierung und Neubau
-          </p>
         </div>
+        <div className="hero-copy mt-12 max-w-xs border-l border-white/45 pl-5 text-sm leading-6 text-white/90 sm:absolute sm:bottom-20 sm:right-8">
+          <strong className="block text-base">Seit über 80 Jahren in Remagen</strong>
+          Persönliche Beratung<br />Heizung · Sanitär · Klima
+        </div>
+        <a href="#leistungen" className="hero-copy absolute bottom-7 left-1/2 inline-flex -translate-x-1/2 items-center gap-2 text-xs font-bold tracking-[.14em] uppercase text-white/85" aria-label="Zu den Leistungen">
+          Scrollen <ArrowDown size={15} />
+        </a>
       </Container>
     </section>
   );

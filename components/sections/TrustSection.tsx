@@ -1,28 +1,9 @@
-import { Check } from "lucide-react";
+import { ArrowUpRight, Check } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { companyClaims } from "@/content/company";
+import { socialProof } from "@/content/social-proof";
 
 export function TrustSection() {
-  const items = [
-    "Persönliche Beratung",
-    "Planung und Modernisierung",
-    "Heizung, Sanitär und Klima aus einer Hand",
-    companyClaims.longevity,
-  ];
-  return (
-    <section className="border-b bg-white py-7">
-      <Container>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {items.map((item) => (
-            <li key={item} className="flex items-center gap-3 text-sm font-semibold">
-              <span className="grid size-6 place-items-center rounded-full bg-[#d8e8e5] text-[var(--primary)]">
-                <Check size={14} strokeWidth={3} />
-              </span>
-              {item}
-            </li>
-          ))}
-        </ul>
-      </Container>
-    </section>
-  );
+  const items = ["Persönliche Beratung", "Planung und Modernisierung", "Heizung, Sanitär und Klima aus einer Hand", companyClaims.longevity];
+  return <><section className="border-b bg-white py-7"><Container><ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{items.map((item) => <li key={item} className="flex items-center gap-3 text-sm font-semibold"><span className="grid size-6 place-items-center rounded-full bg-[#e2efcf] text-[var(--primary)]"><Check size={14} strokeWidth={3} /></span>{item}</li>)}</ul></Container></section><section className="bg-[var(--dark)] py-16 text-white sm:py-20"><Container><div className="flex flex-wrap items-end justify-between gap-6"><div><p className="eyebrow text-[var(--accent)]">Vertrauen wächst im Gespräch</p><h2 className="mt-3 text-3xl font-semibold tracking-[-.05em] sm:text-4xl">Verlässlich in Remagen und Umgebung.</h2></div><p className="max-w-sm text-sm leading-6 text-white/65">Einsatzgebiet und belastbare Referenzen werden hier nach redaktioneller Freigabe ergänzt.</p></div><div className="mt-10 grid divide-y divide-white/15 border-y border-white/15 md:grid-cols-3 md:divide-x md:divide-y-0">{socialProof.map((item) => <article key={item.label} className="p-5 first:pl-0 md:p-6"><p className="text-xs font-bold tracking-[.12em] text-white/55 uppercase">{item.label}</p><p className="mt-3 text-lg font-semibold">{item.value}</p>{item.pending && <span className="mt-4 inline-flex items-center gap-1 text-xs text-[var(--accent)]">Platzhalter <ArrowUpRight size={12} /></span>}</article>)}</div></Container></section></>;
 }

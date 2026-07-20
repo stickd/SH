@@ -1,47 +1,11 @@
+"use client";
+
 import Image from "next/image";
-import { Check } from "lucide-react";
+import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { services } from "@/content/services";
 
 export function BathroomSection() {
-  const service = services.find(({ slug }) => slug === "bad-sanitaer")!;
-  return (
-    <section className="py-20 sm:py-28">
-      <Container className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-        <div className="relative aspect-[4/3] overflow-hidden rounded-[var(--radius-xl)]">
-          <Image
-            src={service.image}
-            alt="Ersetzbares Platzhalterbild eines modernen Badezimmers"
-            fill
-            sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover"
-          />
-        </div>
-        <div>
-          <p className="text-xs font-bold tracking-[0.16em] text-[var(--primary)] uppercase">
-            Bad & Sanitär
-          </p>
-          <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] sm:text-5xl">
-            Ihr neues Bad – durchdacht, modern und passend zu Ihrem Zuhause
-          </h2>
-          <p className="mt-6 text-lg leading-8 text-[var(--foreground-muted)]">
-            Ob Neubau, Sanierung oder ein kleines Bad: Wir finden gemeinsam eine Lösung, die
-            Funktion und Gestaltung verbindet.
-          </p>
-          <ul className="mt-8 grid gap-3">
-            {service.features.slice(0, 3).map((feature) => (
-              <li key={feature} className="flex items-center gap-3">
-                <Check size={18} className="text-[var(--primary)]" />
-                {feature}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-9">
-            <Button href="/leistungen/bad-sanitaer">Badprojekt anfragen</Button>
-          </div>
-        </div>
-      </Container>
-    </section>
-  );
+  const [value, setValue] = useState(58);
+  return <section className="bg-[var(--surface-muted)] py-24 sm:py-32"><Container><div className="grid gap-10 lg:grid-cols-[1.1fr_.9fr] lg:items-end"><div><p className="eyebrow text-[var(--primary)]">Bad & Sanitär</p><h2 className="mt-4 max-w-3xl text-4xl font-semibold tracking-[-.055em] sm:text-6xl">Räume, die sich jeden Tag richtig anfühlen.</h2></div><p className="max-w-md text-lg leading-8 text-[var(--foreground-muted)]">Ob Sanierung oder Neubau: Wir verbinden klare Planung mit Materialien und Details, die zu Ihrem Zuhause passen.</p></div><div className="relative mt-14 aspect-[16/9] overflow-hidden rounded-[var(--radius-lg)] bg-[#cad1ca]"><Image src="/images/services/bathroom-placeholder.webp" alt="Ersetzbares Platzhalterbild eines modernen Badezimmers" fill sizes="(min-width: 768px) 90vw, 100vw" className="object-cover" /><div className="absolute inset-y-0 left-0 overflow-hidden" style={{ width: `${value}%` }}><Image src="/images/services/bathroom-placeholder.webp" alt="" aria-hidden="true" fill sizes="(min-width: 768px) 90vw, 100vw" className="w-auto max-w-none object-cover sepia-[.18] brightness-75" /></div><div className="pointer-events-none absolute inset-y-0 border-l-2 border-white" style={{ left: `${value}%` }} /><input aria-label="Vorher-Nachher-Vergleich verschieben" type="range" min="12" max="88" value={value} onChange={(event) => setValue(Number(event.target.value))} className="absolute inset-x-4 bottom-5 z-10 accent-[var(--accent)]" /><span className="absolute left-5 top-5 rounded-full bg-[#17221d]/75 px-3 py-1 text-xs font-bold text-white">Bestand</span><span className="absolute right-5 top-5 rounded-full bg-white/85 px-3 py-1 text-xs font-bold text-[var(--dark)]">Badkonzept</span></div><div className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-sm font-semibold text-[var(--foreground-muted)]"><span>01 Fliese & Oberfläche</span><span>02 Armaturen</span><span>03 Licht</span><span>04 Duschbereich</span></div><div className="mt-10"><Button href="/#anfrage">Badprojekt anfragen</Button></div></Container></section>;
 }

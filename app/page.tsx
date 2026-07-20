@@ -7,6 +7,7 @@ import { HeroSection } from "@/components/sections/HeroSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { TrustSection } from "@/components/sections/TrustSection";
+import { TechnologyShowcase } from "@/components/sections/TechnologyShowcase";
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <HeroSection />
       <TrustSection />
       <ServicesSection />
+      <TechnologyShowcase />
       <HeatPumpSection />
       <BathroomSection />
       <ProcessSection />

@@ -1,32 +1,6 @@
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
-import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function AboutSection() {
-  return (
-    <section id="unternehmen" className="py-20 sm:py-28">
-      <Container className="grid items-center gap-10 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
-        <div className="relative mx-auto aspect-[3/2] w-full max-w-md overflow-hidden rounded-[var(--radius-lg)] bg-[var(--surface-muted)]">
-          <Image
-            src="/images/company/team-krahe.jpg"
-            alt="Teamfoto von Krahe Sanitär & Heizung"
-            fill
-            sizes="(min-width: 1024px) 35vw, 90vw"
-            className="object-cover"
-          />
-        </div>
-        <div>
-          <SectionHeading
-            eyebrow="Aus Remagen"
-            title="Handwerk und persönliche Beratung"
-            text="Krahe Sanitär & Heizung ist in Remagen ansässig und begleitet Kunden bei Projekten rund um Heizung, Sanitär, Bad, Klima und erneuerbare Energien."
-          />
-          <p className="mt-6 max-w-xl leading-7 text-[var(--foreground-muted)]">
-            Von der Beratung über die Planung bis zur Umsetzung stehen passende Lösungen für Gebäude
-            und Anforderungen im Mittelpunkt.
-          </p>
-        </div>
-      </Container>
-    </section>
-  );
+  return <section id="unternehmen" className="py-24 sm:py-32"><Container><div className="grid gap-10 lg:grid-cols-[.82fr_1.18fr] lg:items-center"><div className="relative mx-auto aspect-[3/2] w-full max-w-xl overflow-hidden rounded-[var(--radius-lg)] bg-[var(--surface-muted)]"><Image src="/images/company/team-krahe.jpg" alt="Teamfoto von Krahe Sanitär & Heizung" fill sizes="(min-width: 1024px) 42vw, 90vw" className="object-cover" /><span className="absolute bottom-5 left-5 bg-[var(--background)] px-3 py-2 text-xs font-bold tracking-[.1em] text-[var(--dark)] uppercase">Teamfoto · aktuell</span></div><div><p className="eyebrow text-[var(--primary)]">Aus Remagen</p><h2 className="mt-4 text-4xl font-semibold tracking-[-.055em] sm:text-6xl">Tradition trifft moderne Technik.</h2><p className="mt-6 max-w-xl text-lg leading-8 text-[var(--foreground-muted)]">Krahe Sanitär & Heizung ist in Remagen ansässig und begleitet Kunden bei Projekten rund um Heizung, Sanitär, Bad, Klima und erneuerbare Energien.</p><blockquote className="mt-10 border-l-2 border-[var(--accent)] pl-5 text-xl font-medium leading-8 tracking-[-.025em]">„Eine gute Lösung beginnt damit, genau zuzuhören.“<footer className="mt-3 text-sm font-normal tracking-normal text-[var(--foreground-muted)]">Zitat des Inhabers – vor Veröffentlichung freigeben</footer></blockquote><ol className="mt-10 grid gap-3 border-t pt-5 sm:grid-cols-3"><li><span className="text-xs font-bold text-[var(--primary)]">01</span><p className="mt-1 text-sm font-semibold">Seit über 80 Jahren</p></li><li><span className="text-xs font-bold text-[var(--primary)]">02</span><p className="mt-1 text-sm font-semibold">Persönlich beraten</p></li><li><span className="text-xs font-bold text-[var(--primary)]">03</span><p className="mt-1 text-sm font-semibold">Zukunftsfähig planen</p></li></ol></div></div></Container></section>;
 }
